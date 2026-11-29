@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Ngọc Anh Thi | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">AnhThi<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Giới thiệu</a>
+        <a href="projects.html">Projects (6)</a>
+        <a href="#contact">Liên hệ</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Chuyển đổi giao diện Sáng/Tối">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Giới thiệu bản thân -->
+    <section class="hero reveal">
+      <img
+        src="anh.jpg"
+        alt="Ảnh đại diện Nguyễn Ngọc Anh Thi"
+        class="avatar"
+        onerror="this.src='https://ui-avatars.com/api/?name=Anh+Thi&background=2563eb&color=fff&size=240'"
+      >
+      <div class="hero-text">
+        <span class="badge">Sinh viên Công nghệ Thông tin • MSSV: 231A290066</span>
+        <h1>Xin chào, mình là <span>Nguyễn Ngọc Anh Thi</span></h1>
+        <p>
+          Sinh viên ngành Công nghệ Thông tin – Trường Đại học Văn Hiến (Lớp Lập trình web 261INT440707).
+          Mình tập trung xây dựng các giao diện web chuẩn Responsive, tối ưu hiệu năng và trải nghiệm người dùng.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">Xem 6 Dự án</a>
+          <a href="https://github.com/nguyenngocanhthi" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kỹ năng -->
+    <section class="section reveal">
+      <h2 class="section-title">Kỹ năng & Công nghệ</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3 (Flexbox, CSS Grid), JavaScript ES6+, Responsive Mobile-First</p>
+        </div>
+        <div class="skill-card">
+          <h3>Công cụ & Triển khai</h3>
+          <p>Git, GitHub, Vercel, Netlify, Cloudflare DNS, HTTPS/SSL, FTP/FileZilla</p>
+        </div>
+        <div class="skill-card">
+          <h3>Cơ sở dữ liệu & Hệ thống</h3>
+          <p>SQL Server, MySQL, Quản trị Tên miền & Hosting</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form liên hệ thuần HTML sử dụng Formspree -->
+    <section id="contact" class="section reveal">
+      <h2 class="section-title">Liên hệ với mình</h2>
+      <p class="section-subtitle">Gửi tin nhắn trực tiếp qua Formspree hoặc email: <strong>panhthib@gmail.com</strong></p>
+
+      <form action="https://formspree.io/f/xpwzgkqr" method="POST" class="contact-form">
+        <div class="form-group">
+          <label for="name">Họ và tên</label>
+          <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email liên hệ</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Nội dung tin nhắn</label>
+          <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung bạn muốn trao đổi..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Gửi tin nhắn</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Nguyễn Ngọc Anh Thi • Deployed with Vercel & Cloudflare</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
